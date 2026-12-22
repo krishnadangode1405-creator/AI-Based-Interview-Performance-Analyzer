@@ -1,0 +1,36 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Database and private interview data
+*.db
+*.sqlite
+*.sqlite3
+recordings/
+uploads/
+
+# Large datasets and generated results
+data/
+results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows and editor files
+Thumbs.db
+.DS_Store
+.vscode/
