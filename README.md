@@ -82,3 +82,37 @@ Academic Year: 2026–2027
 ## Disclaimer
 
 This project is intended for interview practice and educational purposes. Its AI-generated indicators are estimates and should not be treated as definitive measures of a candidate's abilities.
+
+
+
+## 📸 Project Screenshots
+
+### 1. Candidate Login Page
+The login page allows candidates to enter their Candidate ID, full name, password, and interview role to access the interview portal.
+
+![Candidate Login Page](screenshots/1.png)
+
+### 2. Candidate Interview Dashboard
+The dashboard welcomes the candidate and provides an overview of the AI evaluation features, interview setup, and instructions to begin the interview.
+
+![Candidate Interview Dashboard](screenshots/2.png)
+
+### 3. Candidate Evaluation Report
+Displays the overall interview performance score along with individual evaluation metrics, including technical knowledge, speech analysis, eye contact, and posture.
+
+![Candidate Evaluation Report](screenshots/5.png)
+
+### 4. Question-by-Question Review
+Provides a detailed review of interview questions, candidate answers, and evaluation metrics to help identify performance gaps.
+
+![Question-by-Question Review](screenshots/6.png)
+
+### 5. Coaching and Improvement Plan
+Presents candidate strengths and areas for improvement with suggestions to enhance future interview performance.
+
+![Coaching and Improvement Plan](screenshots/7.png)
+
+### 6. Download Evaluation Report
+Allows candidates to download their interview evaluation report in PDF format for future reference.
+
+![Download Evaluation Report](screenshots/8.png)
